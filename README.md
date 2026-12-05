@@ -103,7 +103,7 @@ The datathon dataset is not included in this repository. It was a 1-in-5 sample 
 
 ```bash
 pip install -r requirements.txt
-jupyter nbconvert --to notebook --execute --inplace NEISS_analysis.ipynb   # about one minute
+jupyter nbconvert --to notebook --execute --inplace NEISS_analysis.ipynb   # about two minutes
 ```
 
 Every sample, bootstrap and model uses the seed 42, so repeated runs reproduce the same figures.
@@ -118,4 +118,4 @@ Every sample, bootstrap and model uses the seed 42, so repeated runs reproduce t
 - **1-in-5 extract without design variables:** the confidence intervals are lower bounds on the true uncertainty
 - **Only two consecutive years:** the forecast cannot capture longer cycles
 
-Section P3.3 of the notebook pairs each limitation with the data that would resolve it.
+The notebook's final section pairs each limitation with the data that would resolve it.
