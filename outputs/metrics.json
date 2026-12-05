@@ -1,0 +1,1162 @@
+{
+ "location_not_recorded": {
+  "2005": 0.206,
+  "2014": 0.287,
+  "2023": 0.35,
+  "2024": 0.372
+ },
+ "estimate_M": {
+  "2005": 12.61,
+  "2014": 13.84,
+  "2023": 12.74,
+  "2024": 15.07
+ },
+ "severe_rate": {
+  "2005": 0.0534,
+  "2014": 0.0745,
+  "2023": 0.1286,
+  "2024": 0.1267
+ },
+ "share_65plus": {
+  "2005": 0.1242,
+  "2014": 0.1598,
+  "2023": 0.2514,
+  "2024": 0.2611
+ },
+ "severe_cases_k": {
+  "2005": 667.0,
+  "2014": 1021.0,
+  "2023": 1600.0,
+  "2024": 1871.0
+ },
+ "age_share": {
+  "0-4": {
+   "2005": 0.1157,
+   "2014": 0.109,
+   "2023": 0.0976,
+   "2024": 0.0922
+  },
+  "5-14": {
+   "2005": 0.2115,
+   "2014": 0.1837,
+   "2023": 0.1572,
+   "2024": 0.1476
+  },
+  "15-24": {
+   "2005": 0.1843,
+   "2014": 0.1633,
+   "2023": 0.1333,
+   "2024": 0.1363
+  },
+  "25-44": {
+   "2005": 0.2199,
+   "2014": 0.2095,
+   "2023": 0.1844,
+   "2024": 0.1877
+  },
+  "45-64": {
+   "2005": 0.1443,
+   "2014": 0.1747,
+   "2023": 0.1761,
+   "2024": 0.175
+  },
+  "65-74": {
+   "2005": 0.0411,
+   "2014": 0.0599,
+   "2023": 0.1013,
+   "2024": 0.1054
+  },
+  "75-84": {
+   "2005": 0.0493,
+   "2014": 0.0535,
+   "2023": 0.0888,
+   "2024": 0.0944
+  },
+  "85+": {
+   "2005": 0.0339,
+   "2014": 0.0465,
+   "2023": 0.0612,
+   "2024": 0.0614
+  }
+ },
+ "age_vol_change": {
+  "0-4": -4.8,
+  "5-14": -16.6,
+  "15-24": -11.6,
+  "25-44": 2.0,
+  "45-64": 44.9,
+  "65-74": 206.4,
+  "75-84": 128.9,
+  "85+": 116.4
+ },
+ "product_groups": [
+  {
+   "product_group": "Floors, stairs & building parts",
+   "est_2014_M": 3.4643,
+   "est_2024_M": 3.6103,
+   "avg_annual_M": 3.3203,
+   "severe_rate_2324": 0.1877,
+   "share_65plus_2324": 0.3879,
+   "growth_14_24": 0.0422,
+   "severe_per_yr_2324_k": 614.1127
+  },
+  {
+   "product_group": "Furniture",
+   "est_2014_M": 2.0329,
+   "est_2024_M": 2.5021,
+   "avg_annual_M": 2.0606,
+   "severe_rate_2324": 0.1722,
+   "share_65plus_2324": 0.4181,
+   "growth_14_24": 0.2308,
+   "severe_per_yr_2324_k": 387.9141
+  },
+  {
+   "product_group": "Fitness & recreation",
+   "est_2014_M": 1.5215,
+   "est_2024_M": 1.616,
+   "avg_annual_M": 1.4615,
+   "severe_rate_2324": 0.0705,
+   "share_65plus_2324": 0.0953,
+   "growth_14_24": 0.0621,
+   "severe_per_yr_2324_k": 105.5797
+  },
+  {
+   "product_group": "Team & ball sports",
+   "est_2014_M": 1.7733,
+   "est_2024_M": 1.6112,
+   "avg_annual_M": 1.6151,
+   "severe_rate_2324": 0.0327,
+   "share_65plus_2324": 0.0423,
+   "growth_14_24": -0.0914,
+   "severe_per_yr_2324_k": 47.4872
+  },
+  {
+   "product_group": "Kitchen & cooking",
+   "est_2014_M": 0.9961,
+   "est_2024_M": 1.0566,
+   "avg_annual_M": 0.9932,
+   "severe_rate_2324": 0.0539,
+   "share_65plus_2324": 0.1539,
+   "growth_14_24": 0.0608,
+   "severe_per_yr_2324_k": 51.1166
+  },
+  {
+   "product_group": "Tools, yard & DIY",
+   "est_2014_M": 0.9569,
+   "est_2024_M": 0.9291,
+   "avg_annual_M": 0.8936,
+   "severe_rate_2324": 0.1089,
+   "share_65plus_2324": 0.2669,
+   "growth_14_24": -0.0291,
+   "severe_per_yr_2324_k": 90.1815
+  },
+  {
+   "product_group": "Household items & appliances",
+   "est_2014_M": 0.7979,
+   "est_2024_M": 0.8898,
+   "avg_annual_M": 0.7849,
+   "severe_rate_2324": 0.1045,
+   "share_65plus_2324": 0.2346,
+   "growth_14_24": 0.1152,
+   "severe_per_yr_2324_k": 82.8097
+  },
+  {
+   "product_group": "Bikes & micromobility",
+   "est_2014_M": 0.6862,
+   "est_2024_M": 0.8658,
+   "avg_annual_M": 0.7454,
+   "severe_rate_2324": 0.1258,
+   "share_65plus_2324": 0.084,
+   "growth_14_24": 0.2616,
+   "severe_per_yr_2324_k": 97.41
+  },
+  {
+   "product_group": "Clothing & personal items",
+   "est_2014_M": 0.5063,
+   "est_2024_M": 0.6375,
+   "avg_annual_M": 0.4958,
+   "severe_rate_2324": 0.0954,
+   "share_65plus_2324": 0.2758,
+   "growth_14_24": 0.2592,
+   "severe_per_yr_2324_k": 53.6005
+  },
+  {
+   "product_group": "Bathroom",
+   "est_2014_M": 0.427,
+   "est_2024_M": 0.6066,
+   "avg_annual_M": 0.4535,
+   "severe_rate_2324": 0.2378,
+   "share_65plus_2324": 0.4651,
+   "growth_14_24": 0.4205,
+   "severe_per_yr_2324_k": 128.4816
+  },
+  {
+   "product_group": "Toys, babies & kids' products",
+   "est_2014_M": 0.2118,
+   "est_2024_M": 0.2389,
+   "avg_annual_M": 0.2165,
+   "severe_rate_2324": 0.0485,
+   "share_65plus_2324": 0.0372,
+   "growth_14_24": 0.1276,
+   "severe_per_yr_2324_k": 10.825
+  },
+  {
+   "product_group": "Off-road & recreational vehicles",
+   "est_2014_M": 0.2166,
+   "est_2024_M": 0.2292,
+   "avg_annual_M": 0.2299,
+   "severe_rate_2324": 0.1966,
+   "share_65plus_2324": 0.0852,
+   "growth_14_24": 0.0581,
+   "severe_per_yr_2324_k": 43.1128
+  },
+  {
+   "product_group": "Medicines, chemicals & poisons",
+   "est_2014_M": 0.2054,
+   "est_2024_M": 0.2108,
+   "avg_annual_M": 0.2072,
+   "severe_rate_2324": 0.1016,
+   "share_65plus_2324": 0.1028,
+   "growth_14_24": 0.0262,
+   "severe_per_yr_2324_k": 19.1613
+  },
+  {
+   "product_group": "Other",
+   "est_2014_M": 0.046,
+   "est_2024_M": 0.0646,
+   "avg_annual_M": 0.0882,
+   "severe_rate_2324": 0.0651,
+   "share_65plus_2324": 0.1374,
+   "growth_14_24": 0.4061,
+   "severe_per_yr_2324_k": 3.3902
+  }
+ ],
+ "top_risers": [
+  {
+   "product": "Beds or bedframes, other or not specified",
+   "est_2014_k": 611.626,
+   "est_2024_k": 943.165,
+   "delta_k": 331.539,
+   "growth": 0.542
+  },
+  {
+   "product": "Floors or flooring materials",
+   "est_2014_k": 1115.539,
+   "est_2024_k": 1213.169,
+   "delta_k": 97.63,
+   "growth": 0.088
+  },
+  {
+   "product": "Toilets",
+   "est_2014_k": 97.324,
+   "est_2024_k": 186.02,
+   "delta_k": 88.696,
+   "growth": 0.911
+  },
+  {
+   "product": "Bathtubs or showers",
+   "est_2014_k": 293.748,
+   "est_2024_k": 369.347,
+   "delta_k": 75.599,
+   "growth": 0.257
+  },
+  {
+   "product": "Chairs, other or not specified",
+   "est_2014_k": 316.485,
+   "est_2024_k": 388.792,
+   "delta_k": 72.307,
+   "growth": 0.228
+  },
+  {
+   "product": "Stairs or steps",
+   "est_2014_k": 1133.051,
+   "est_2024_k": 1192.569,
+   "delta_k": 59.518,
+   "growth": 0.053
+  },
+  {
+   "product": "Exercise (activity or apparel, without equip)",
+   "est_2014_k": 297.584,
+   "est_2024_k": 350.31,
+   "delta_k": 52.726,
+   "growth": 0.177
+  },
+  {
+   "product": "Footwear",
+   "est_2014_k": 146.36,
+   "est_2024_k": 193.342,
+   "delta_k": 46.982,
+   "growth": 0.321
+  }
+ ],
+ "home_share_known_2324": 0.5729,
+ "home_share_all_2324": 0.3657,
+ "alcohol": {
+  "share_all": 0.0215,
+  "severe_yes": 0.2446,
+  "severe_no": 0.125,
+  "share_by_age": {
+   "0-4": 0.0001,
+   "5-14": 0.0005,
+   "15-24": 0.0179,
+   "25-44": 0.0361,
+   "45-64": 0.0438,
+   "65-74": 0.0307,
+   "75-84": 0.0122,
+   "85+": 0.0043
+  },
+  "fall_share_of_alcohol": 0.691
+ },
+ "ci": {
+  "2005": {
+   "severe_lo_hi": [
+    0.0515,
+    0.0555
+   ],
+   "share65_lo_hi": [
+    0.1212,
+    0.1276
+   ]
+  },
+  "2014": {
+   "severe_lo_hi": [
+    0.0722,
+    0.0768
+   ],
+   "share65_lo_hi": [
+    0.1565,
+    0.1635
+   ]
+  },
+  "2023": {
+   "severe_lo_hi": [
+    0.1255,
+    0.1316
+   ],
+   "share65_lo_hi": [
+    0.247,
+    0.2558
+   ]
+  },
+  "2024": {
+   "severe_lo_hi": [
+    0.1239,
+    0.1295
+   ],
+   "share65_lo_hi": [
+    0.2568,
+    0.2652
+   ]
+  }
+ },
+ "severe_by_age": {
+  "0-4": {
+   "2005": 0.0293,
+   "2014": 0.0363,
+   "2023": 0.0445,
+   "2024": 0.0381
+  },
+  "5-14": {
+   "2005": 0.0264,
+   "2014": 0.0257,
+   "2023": 0.0334,
+   "2024": 0.0335
+  },
+  "15-24": {
+   "2005": 0.0212,
+   "2014": 0.023,
+   "2023": 0.0431,
+   "2024": 0.0381
+  },
+  "25-44": {
+   "2005": 0.0247,
+   "2014": 0.0341,
+   "2023": 0.0694,
+   "2024": 0.0704
+  },
+  "45-64": {
+   "2005": 0.062,
+   "2014": 0.0853,
+   "2023": 0.1374,
+   "2024": 0.1321
+  },
+  "65-74": {
+   "2005": 0.1335,
+   "2014": 0.1768,
+   "2023": 0.2444,
+   "2024": 0.2336
+  },
+  "75-84": {
+   "2005": 0.2117,
+   "2014": 0.2532,
+   "2023": 0.3244,
+   "2024": 0.3172
+  },
+  "85+": {
+   "2005": 0.2965,
+   "2014": 0.3386,
+   "2023": 0.3579,
+   "2024": 0.354
+  }
+ },
+ "shift_share": {
+  "start": 0.0534,
+  "end": 0.1267,
+  "mix_pp": 3.03,
+  "rate_pp": 4.3,
+  "mix_share": 0.413,
+  "table": [
+   {
+    "period": "2005 to 2024",
+    "cells": "age",
+    "rate_start": 0.0534,
+    "rate_end": 0.1267,
+    "change_pp": 7.3378,
+    "mix_pp (ageing)": 3.0336,
+    "rate_pp (within-age)": 4.3043,
+    "mix_share": 0.4134
+   },
+   {
+    "period": "2005 to 2024",
+    "cells": "age x hospital type",
+    "rate_start": 0.0534,
+    "rate_end": 0.1267,
+    "change_pp": 7.3378,
+    "mix_pp (ageing)": 3.0515,
+    "rate_pp (within-age)": 4.2863,
+    "mix_share": 0.4159
+   },
+   {
+    "period": "2014 to 2024",
+    "cells": "age",
+    "rate_start": 0.0745,
+    "rate_end": 0.1267,
+    "change_pp": 5.2219,
+    "mix_pp (ageing)": 2.2855,
+    "rate_pp (within-age)": 2.9364,
+    "mix_share": 0.4377
+   },
+   {
+    "period": "2014 to 2024",
+    "cells": "age x hospital type",
+    "rate_start": 0.0745,
+    "rate_end": 0.1267,
+    "change_pp": 5.2219,
+    "mix_pp (ageing)": 2.0938,
+    "rate_pp (within-age)": 3.1281,
+    "mix_share": 0.401
+   },
+   {
+    "period": "2005 to 2014",
+    "cells": "age",
+    "rate_start": 0.0534,
+    "rate_end": 0.0745,
+    "change_pp": 2.1159,
+    "mix_pp (ageing)": 0.8463,
+    "rate_pp (within-age)": 1.2696,
+    "mix_share": 0.4
+   },
+   {
+    "period": "2005 to 2014",
+    "cells": "age x hospital type",
+    "rate_start": 0.0534,
+    "rate_end": 0.0745,
+    "change_pp": 2.1159,
+    "mix_pp (ageing)": 0.9203,
+    "rate_pp (within-age)": 1.1956,
+    "mix_share": 0.4349
+   }
+  ]
+ },
+ "per_capita": {
+  "visits_65plus_M": {
+   "2005": 1.567,
+   "2014": 2.2125,
+   "2023": 3.2026,
+   "2024": 3.9344
+  },
+  "visits_under65_M": {
+   "2005": 11.0443,
+   "2014": 11.6297,
+   "2023": 9.5364,
+   "2024": 11.1327
+  },
+  "severe_65plus_k": {
+   "2005": 326.0257,
+   "2014": 549.421,
+   "2023": 952.0469,
+   "2024": 1137.0927
+  },
+  "pop_share_65plus": {
+   "2005": 0.1245,
+   "2014": 0.1451,
+   "2023": 0.1768,
+   "2024": 0.1799
+  },
+  "visits_per_1000_65plus": {
+   "2005": 42.5806,
+   "2014": 47.8889,
+   "2023": 54.0972,
+   "2024": 64.288
+  },
+  "visits_per_1000_under65": {
+   "2005": 42.6914,
+   "2014": 42.7247,
+   "2023": 34.5898,
+   "2024": 39.9163
+  },
+  "severe_per_1000_65plus": {
+   "2005": 8.8594,
+   "2014": 11.8922,
+   "2023": 16.0819,
+   "2024": 18.5799
+  }
+ },
+ "model_results": [
+  {
+   "model": "Logistic regression (prevention)",
+   "params": 133,
+   "ROC_AUC": 0.8034,
+   "PR_AUC": 0.3575,
+   "Brier": 0.095,
+   "top10_capture": 0.3263,
+   "view": "prevention",
+   "trees": NaN
+  },
+  {
+   "model": "LightGBM (prevention)",
+   "params": 32452,
+   "ROC_AUC": 0.8101,
+   "PR_AUC": 0.3757,
+   "Brier": 0.0933,
+   "top10_capture": 0.3359,
+   "view": "prevention",
+   "trees": 532.0
+  },
+  {
+   "model": "Logistic regression (clinical)",
+   "params": 189,
+   "ROC_AUC": 0.8549,
+   "PR_AUC": 0.5003,
+   "Brier": 0.0835,
+   "top10_capture": 0.4186,
+   "view": "clinical",
+   "trees": NaN
+  },
+  {
+   "model": "LightGBM (clinical)",
+   "params": 33855,
+   "ROC_AUC": 0.8753,
+   "PR_AUC": 0.5485,
+   "Brier": 0.0786,
+   "top10_capture": 0.4532,
+   "view": "clinical",
+   "trees": 555.0
+  }
+ ],
+ "prevalence_2024": 0.1267,
+ "shap_importance": {
+  "age_years": 0.7656,
+  "product_top": 0.2933,
+  "mechanism": 0.2577,
+  "hospital_type": 0.1761,
+  "sex": 0.1449,
+  "product_group": 0.1287,
+  "location": 0.0664,
+  "syncope": 0.0451,
+  "weekday": 0.0438,
+  "month": 0.0281,
+  "blood_thinner": 0.0003
+ },
+ "shap_mechanism": {
+  "Overexertion": -0.694,
+  "Cut / pierce": -0.665,
+  "Caught / crushed": -0.452,
+  "Struck / collision": -0.333,
+  "Other / unspecified": -0.044,
+  "Fall": 0.227,
+  "Ingestion / poisoning": 0.776
+ },
+ "shap_product_group": {
+  "Team & ball sports": -0.161,
+  "Furniture": -0.088,
+  "Floors, stairs & building parts": -0.065,
+  "Kitchen & cooking": -0.05,
+  "Toys, babies & kids' products": -0.048,
+  "Household items & appliances": -0.024,
+  "Clothing & personal items": -0.024,
+  "Bathroom": 0.019,
+  "Medicines, chemicals & poisons": 0.081,
+  "Tools, yard & DIY": 0.093,
+  "Fitness & recreation": 0.205,
+  "Bikes & micromobility": 0.35,
+  "Off-road & recreational vehicles": 0.93
+ },
+ "auc_by_age": {
+  "0-4": 0.739,
+  "5-14": 0.722,
+  "15-24": 0.719,
+  "25-44": 0.71,
+  "45-64": 0.717,
+  "65-74": 0.704,
+  "75-84": 0.662,
+  "85+": 0.644
+ },
+ "nlp_results": {
+  "model": "TF-IDF + logistic regression (narrative only)",
+  "params": 12149,
+  "ROC_AUC": 0.8167,
+  "PR_AUC": 0.4186,
+  "Brier": 0.0909,
+  "top10_capture": 0.3593
+ },
+ "nlp_top_pos": {
+  "FEMUR": 8.59,
+  "SKULL": 6.676,
+  "WEAKNESS": 6.153,
+  "HIP": 6.082,
+  "FOUND": 4.638,
+  "WEAK": 4.308,
+  "AMS": 4.258,
+  "UNRESPONSIVE": 4.238,
+  "SPINE": 4.217,
+  "CARDIAC": 4.215,
+  "PELVIS": 4.019,
+  "PELVIC": 3.95,
+  "CHEST PAIN": 3.855,
+  "SYNCOPE": 3.771,
+  "FD": 3.723,
+  "COLLAPSED": 3.562,
+  "FALL": 3.555,
+  "FOR SYNCOPE": 3.145,
+  "FALLS": 3.102,
+  "ESOPHAGUS": 3.056,
+  "FELL": 2.986,
+  "BURNS": 2.916,
+  "OPEN": 2.91,
+  "SAW": 2.838,
+  "FROM HOME": 2.803
+ },
+ "nlp_top_neg": {
+  "FINGER": -4.804,
+  "CHIN": -4.024,
+  "EAR": -3.815,
+  "WRIST": -3.459,
+  "LIP": -3.256,
+  "RASH": -3.225,
+  "KNEE": -3.14,
+  "THUMB": -3.121,
+  "NOSE": -2.999,
+  "TOE": -2.998,
+  "RUNNING": -2.911,
+  "CONT": -2.903,
+  "HAND": -2.853,
+  "FOREHEAD": -2.746,
+  "FOOT": -2.654
+ },
+ "flags_65plus": {
+  "syncope": {
+   "share_of_65plus_visits": 0.062,
+   "severe_if_flag": 0.4621,
+   "severe_if_not": 0.285
+  },
+  "blood_thinner": {
+   "share_of_65plus_visits": 0.0232,
+   "severe_if_flag": 0.2702,
+   "severe_if_not": 0.2966
+  },
+  "fall (mechanism)": {
+   "share_of_65plus_visits": 0.7619,
+   "severe_if_flag": 0.3286,
+   "severe_if_not": 0.1914
+  }
+ },
+ "top_segments": [
+  {
+   "age_band": "75-84",
+   "product_group": "Floors, stairs & building parts",
+   "severe_per_yr_k": 166.6831,
+   "severe_2014_k": 88.4145,
+   "growth_vs_2014": 0.8852,
+   "share_of_all_severe": 0.0961
+  },
+  {
+   "age_band": "85+",
+   "product_group": "Floors, stairs & building parts",
+   "severe_per_yr_k": 144.3655,
+   "severe_2014_k": 110.5069,
+   "growth_vs_2014": 0.3064,
+   "share_of_all_severe": 0.0832
+  },
+  {
+   "age_band": "65-74",
+   "product_group": "Floors, stairs & building parts",
+   "severe_per_yr_k": 128.1955,
+   "severe_2014_k": 64.2339,
+   "growth_vs_2014": 0.9958,
+   "share_of_all_severe": 0.0739
+  },
+  {
+   "age_band": "75-84",
+   "product_group": "Furniture",
+   "severe_per_yr_k": 119.1945,
+   "severe_2014_k": 43.2147,
+   "growth_vs_2014": 1.7582,
+   "share_of_all_severe": 0.0687
+  },
+  {
+   "age_band": "45-64",
+   "product_group": "Floors, stairs & building parts",
+   "severe_per_yr_k": 105.4626,
+   "severe_2014_k": 74.6614,
+   "growth_vs_2014": 0.4125,
+   "share_of_all_severe": 0.0608
+  },
+  {
+   "age_band": "85+",
+   "product_group": "Furniture",
+   "severe_per_yr_k": 99.1919,
+   "severe_2014_k": 66.0843,
+   "growth_vs_2014": 0.501,
+   "share_of_all_severe": 0.0572
+  },
+  {
+   "age_band": "65-74",
+   "product_group": "Furniture",
+   "severe_per_yr_k": 86.1769,
+   "severe_2014_k": 34.3271,
+   "growth_vs_2014": 1.5105,
+   "share_of_all_severe": 0.0497
+  },
+  {
+   "age_band": "45-64",
+   "product_group": "Furniture",
+   "severe_per_yr_k": 53.8447,
+   "severe_2014_k": 21.9656,
+   "growth_vs_2014": 1.4513,
+   "share_of_all_severe": 0.031
+  },
+  {
+   "age_band": "25-44",
+   "product_group": "Floors, stairs & building parts",
+   "severe_per_yr_k": 44.9859,
+   "severe_2014_k": 33.8391,
+   "growth_vs_2014": 0.3294,
+   "share_of_all_severe": 0.0259
+  },
+  {
+   "age_band": "75-84",
+   "product_group": "Bathroom",
+   "severe_per_yr_k": 36.2096,
+   "severe_2014_k": 14.8841,
+   "growth_vs_2014": 1.4328,
+   "share_of_all_severe": 0.0209
+  }
+ ],
+ "top10_share_of_severe": 0.5673,
+ "share_severe_65plus_2324": 0.602,
+ "prod65_top": [
+  {
+   "product": "Floors or flooring materials",
+   "visits_k": 714.0312,
+   "severe_k": 284.083,
+   "severe_rate": 0.3979,
+   "rows": 2724.0
+  },
+  {
+   "product": "Beds or bedframes, other or not specified",
+   "visits_k": 480.4251,
+   "severe_k": 167.7575,
+   "severe_rate": 0.3492,
+   "rows": 1962.0
+  },
+  {
+   "product": "Stairs or steps",
+   "visits_k": 372.9768,
+   "severe_k": 108.5469,
+   "severe_rate": 0.291,
+   "rows": 1532.0
+  },
+  {
+   "product": "Chairs, other or not specified",
+   "visits_k": 186.751,
+   "severe_k": 62.362,
+   "severe_rate": 0.3339,
+   "rows": 748.0
+  },
+  {
+   "product": "Toilets",
+   "visits_k": 118.2011,
+   "severe_k": 50.1411,
+   "severe_rate": 0.4242,
+   "rows": 471.0
+  },
+  {
+   "product": "Bathtubs or showers",
+   "visits_k": 140.6345,
+   "severe_k": 48.3808,
+   "severe_rate": 0.344,
+   "rows": 563.0
+  },
+  {
+   "product": "Rugs or carpets, not specified",
+   "visits_k": 70.4564,
+   "severe_k": 23.3557,
+   "severe_rate": 0.3315,
+   "rows": 274.0
+  },
+  {
+   "product": "Tables (excl. baby changing, billiard or pool tables)",
+   "visits_k": 81.9323,
+   "severe_k": 22.2608,
+   "severe_rate": 0.2717,
+   "rows": 319.0
+  },
+  {
+   "product": "Ceilings and walls (interior part of completed structure)",
+   "visits_k": 70.5459,
+   "severe_k": 19.7261,
+   "severe_rate": 0.2796,
+   "rows": 283.0
+  },
+  {
+   "product": "Footwear",
+   "visits_k": 71.7198,
+   "severe_k": 17.0878,
+   "severe_rate": 0.2383,
+   "rows": 286.0
+  },
+  {
+   "product": "Recliner chair",
+   "visits_k": 39.541,
+   "severe_k": 16.3609,
+   "severe_rate": 0.4138,
+   "rows": 142.0
+  },
+  {
+   "product": "Sofas, couches, davenports, divans or studio couches",
+   "visits_k": 46.0777,
+   "severe_k": 16.0413,
+   "severe_rate": 0.3481,
+   "rows": 196.0
+  }
+ ],
+ "impact": {
+  "falls65_visits_M": 2.689,
+  "falls65_severe_k": 883.7,
+  "falls65_home_severe_k": 516.5,
+  "cost_per_admission": 30000,
+  "scenarios": [
+   {
+    "effect": 0.1,
+    "label": "Conservative (10%)",
+    "severe_avoided_k": 88.3676,
+    "cost_avoided_USD_bn": 2.651
+   },
+   {
+    "effect": 0.19,
+    "label": "Home modification (19%)",
+    "severe_avoided_k": 167.8984,
+    "cost_avoided_USD_bn": 5.037
+   },
+   {
+    "effect": 0.23,
+    "label": "Exercise programme (23%)",
+    "severe_avoided_k": 203.2454,
+    "cost_avoided_USD_bn": 6.0974
+   },
+   {
+    "effect": 0.3,
+    "label": "Combined, high-risk (30%)",
+    "severe_avoided_k": 265.1027,
+    "cost_avoided_USD_bn": 7.9531
+   }
+  ]
+ },
+ "falls65_share_of_all_severe": 0.5093,
+ "sensitivity": {
+  "2005": {
+   "severe (main)": 0.0534,
+   "severe incl. held for obs.": 0.0563,
+   "severe, location recorded only": 0.0576
+  },
+  "2014": {
+   "severe (main)": 0.0745,
+   "severe incl. held for obs.": 0.0794,
+   "severe, location recorded only": 0.0846
+  },
+  "2023": {
+   "severe (main)": 0.1286,
+   "severe incl. held for obs.": 0.1388,
+   "severe, location recorded only": 0.1394
+  },
+  "2024": {
+   "severe (main)": 0.1267,
+   "severe incl. held for obs.": 0.1355,
+   "severe, location recorded only": 0.1408
+  }
+ },
+ "ps_surge": {
+  "est23_M": 12.74,
+  "est24_M": 15.07,
+  "change": 0.1828,
+  "ci": [
+   0.1749,
+   0.1915
+  ],
+  "rows_change": 0.0692,
+  "wpr_change": 0.1062,
+  "share_from_weights": 0.601,
+  "like_for_like": 0.1164,
+  "vs2014": 0.0886,
+  "dip23_vs14": -0.0796
+ },
+ "ps_ebike": {
+  "code": {
+   "2005": {
+    "rows": 44.0,
+    "est_k": 8.6466,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.133,
+    "median_age": 33.0
+   },
+   "2014": {
+    "rows": 69.0,
+    "est_k": 10.8166,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.0879,
+    "median_age": 30.0
+   },
+   "2023": {
+    "rows": 395.0,
+    "est_k": 81.258,
+    "deaths_rows": 2.0,
+    "severe_rate": 0.1861,
+    "median_age": 30.0
+   },
+   "2024": {
+    "rows": 446.0,
+    "est_k": 99.7546,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.1751,
+    "median_age": 32.0
+   }
+  },
+  "text": {
+   "2005": {
+    "rows": 1.0,
+    "est_k": 0.0775,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.0,
+    "median_age": 4.0
+   },
+   "2014": {
+    "rows": 1.0,
+    "est_k": 0.0715,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.0,
+    "median_age": 58.0
+   },
+   "2023": {
+    "rows": 161.0,
+    "est_k": 31.192,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.1331,
+    "median_age": 33.0
+   },
+   "2024": {
+    "rows": 221.0,
+    "est_k": 50.6811,
+    "deaths_rows": 0.0,
+    "severe_rate": 0.1607,
+    "median_age": 33.0
+   }
+  },
+  "growth_code": 0.2276,
+  "ci_code": [
+   0.1503,
+   0.3236
+  ],
+  "growth_text": 0.6248,
+  "ci_text": [
+   0.4237,
+   0.8559
+  ],
+  "x_2014_2024_code": 9.22,
+  "est24_split": {
+   "Electric power-assisted pedal bicycles": 56.0,
+   "Power-assisted cycles, not elsewhere classified": 43.8
+  },
+  "all_severe_2024": 0.1267,
+  "deaths_2024_all_rows": 56
+ },
+ "ps_forecast": {
+  "E-bikes (narrative)": {
+   "growth": 0.6248,
+   "growth_ci": [
+    0.4271,
+    0.8456
+   ],
+   "y2024_k": 50.7,
+   "f2026_k": 133.8,
+   "f2026_ci_k": [
+    99.0,
+    181.1
+   ]
+  },
+  "Falls, adults 65+": {
+   "growth": 0.2156,
+   "growth_ci": [
+    0.1953,
+    0.2325
+   ],
+   "y2024_k": 2979.5,
+   "f2026_k": 4402.7,
+   "f2026_ci_k": [
+    4231.8,
+    4548.8
+   ]
+  },
+  "sarima_ebike_2026_ci_k": [
+   2.1,
+   1013.3
+  ]
+ },
+ "ps_logit": {
+  "n": 49244,
+  "or": {
+   "E-bike": {
+    "OR": 1.2991,
+    "lo": 1.0135,
+    "hi": 1.6652,
+    "p": 0.0388
+   },
+   "Fall: floors/stairs": {
+    "OR": 1.0418,
+    "lo": 0.9362,
+    "hi": 1.1593,
+    "p": 0.4529
+   },
+   "Fall: furniture/bathroom": {
+    "OR": 1.0356,
+    "lo": 0.9286,
+    "hi": 1.155,
+    "p": 0.5297
+   },
+   "Powered scooter": {
+    "OR": 1.1937,
+    "lo": 0.9593,
+    "hi": 1.4854,
+    "p": 0.1125
+   }
+  },
+  "pred": {
+   "E-bike": {
+    "25-44": 0.1506,
+    "75-84": 0.4837
+   },
+   "Fall: floors/stairs": {
+    "25-44": 0.1245,
+    "75-84": 0.429
+   },
+   "Fall: furniture/bathroom": {
+    "25-44": 0.1238,
+    "75-84": 0.4276
+   },
+   "Pedal bicycle": {
+    "25-44": 0.1201,
+    "75-84": 0.419
+   },
+   "Powered scooter": {
+    "25-44": 0.1401,
+    "75-84": 0.4626
+   }
+  },
+  "ebike_share_young": 0.728
+ },
+ "ps_models": [
+  {
+   "model": "Logistic regression",
+   "params": 133,
+   "ROC_AUC": 0.8034,
+   "PR_AUC": 0.3575,
+   "Brier": 0.095,
+   "top10_capture": 0.3263
+  },
+  {
+   "model": "Random forest",
+   "params": 296364,
+   "ROC_AUC": 0.8049,
+   "PR_AUC": 0.3703,
+   "Brier": 0.0955,
+   "top10_capture": 0.3338
+  },
+  {
+   "model": "Neural network (MLP 64-32)",
+   "params": 10561,
+   "ROC_AUC": 0.8077,
+   "PR_AUC": 0.3702,
+   "Brier": 0.0941,
+   "top10_capture": 0.34
+  },
+  {
+   "model": "LightGBM",
+   "params": 32452,
+   "ROC_AUC": 0.8101,
+   "PR_AUC": 0.3757,
+   "Brier": 0.0933,
+   "top10_capture": 0.3359
+  }
+ ],
+ "ps_best_model": "LightGBM",
+ "ps_targets": {
+  "Powered scooters": {
+   "visits_k": 110.9,
+   "expected_severe_k": 11.707,
+   "observed_severe_k": 12.862,
+   "ratio_to_ebike": 0.872
+  },
+  "E-bikes": {
+   "visits_k": 97.735,
+   "expected_severe_k": 13.421,
+   "observed_severe_k": 17.007,
+   "ratio_to_ebike": 1.0
+  },
+  "Medicines & poisons": {
+   "visits_k": 203.611,
+   "expected_severe_k": 17.218,
+   "observed_severe_k": 20.125,
+   "ratio_to_ebike": 1.283
+  },
+  "Team & ball sports": {
+   "visits_k": 1586.033,
+   "expected_severe_k": 43.784,
+   "observed_severe_k": 49.531,
+   "ratio_to_ebike": 3.262
+  },
+  "Pedal bicycles": {
+   "visits_k": 418.111,
+   "expected_severe_k": 45.511,
+   "observed_severe_k": 50.691,
+   "ratio_to_ebike": 3.391
+  },
+  "Falls, children 0-14": {
+   "visits_k": 1669.045,
+   "expected_severe_k": 57.731,
+   "observed_severe_k": 56.395,
+   "ratio_to_ebike": 4.302
+  },
+  "Falls, adults 15-64": {
+   "visits_k": 2843.031,
+   "expected_severe_k": 252.785,
+   "observed_severe_k": 337.248,
+   "ratio_to_ebike": 18.835
+  },
+  "Falls, adults 65+": {
+   "visits_k": 2951.724,
+   "expected_severe_k": 849.097,
+   "observed_severe_k": 957.059,
+   "ratio_to_ebike": 63.267
+  }
+ }
+}
