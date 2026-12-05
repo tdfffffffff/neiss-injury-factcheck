@@ -2,9 +2,9 @@
 
 > A viral headline claimed that US product injuries surged 18% in 2024 and that e-bike injuries nearly quadrupled in a year. Using 286,000 emergency-room visits from the US National Electronic Injury Surveillance System (NEISS), this project tests each claim like for like and decides where a regulator's US$10M prevention budget should go.
 
-**2nd Runner-Up at the BAC Datathon 2026.**
+**2nd Runner-Up at the BAC Datathon 2026, as team Ctrl+Y.**
 
-**Tech stack:** Python, pandas, NumPy, scikit-learn, LightGBM, SHAP, statsmodels, matplotlib, seaborn, python-pptx, Jupyter
+**Tech stack:** Python, pandas, NumPy, scikit-learn, LightGBM, SHAP, statsmodels, matplotlib, seaborn, Jupyter
 
 ---
 
@@ -13,7 +13,7 @@
 - **Overturned all three headline claims:** "surged 18%" is true but misleading, "quadrupled" is false, and "deadly new threat" is not supported
 - **Redirected the $10M:** falls among adults 65+ carry **63 times the predicted severe burden of e-bikes**, so we recommended a fall-prevention campaign that could avert **168,000 to 203,000 severe cases a year** at full reach, and no e-bike ban
 - **Three models, each the simplest that answers its question:** a Poisson forecast, an adjusted logistic regression and a four-model severity classifier tested on unseen 2024 data
-- **A deck that cannot drift from the analysis:** all five slides are generated from the notebook's own metrics file
+- **Presented to the judges** in a 7-slide deck: the fact-check, the models, the recommendation and the limitations
 
 ---
 
@@ -39,7 +39,7 @@ A safety regulator holds **US$10M for one national prevention campaign in 2026**
 |---|---|
 | Data | 285,559 ER visits (a 1-in-5 NEISS sample), 15 columns, for 2005, 2014, 2023 and 2024 |
 | Severe outcome | Admitted, transferred to another hospital, or died |
-| Deliverables | A 5-slide pitch deck and a reproducible analysis notebook |
+| Deliverables | A pitch deck and a reproducible analysis notebook |
 | Traps | Rows are not totals (each carries a survey weight), and both the weights and the product codes changed between 2023 and 2024 |
 
 ---
@@ -89,10 +89,9 @@ A safety regulator holds **US$10M for one national prevention campaign in 2026**
 ```text
 neiss-injury-factcheck/
 ├── NEISS_analysis.ipynb            full analysis, executed with outputs: cleaning, EDA, fact-check, models, recommendation
-├── BAC_Datathon_NEISS_Final.pptx   the submitted 5-slide deck, with speaker notes
-├── build_deck_final.py             builds the deck from figures/ and outputs/metrics.json
+├── BAC_Datathon_2026_CtrlY_Deck.pdf   the deck presented to the judges
 ├── figures/                        every chart, written by the notebook
-├── outputs/metrics.json            every number quoted in the deck, written by the notebook
+├── outputs/metrics.json            every number in the analysis, written by the notebook
 └── requirements.txt
 ```
 
@@ -105,7 +104,6 @@ The datathon dataset is not included in this repository. It was a 1-in-5 sample 
 ```bash
 pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace NEISS_analysis.ipynb   # about one minute
-python build_deck_final.py
 ```
 
 Every sample, bootstrap and model uses the seed 42, so repeated runs reproduce the same figures.
