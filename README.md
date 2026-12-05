@@ -10,12 +10,10 @@
 
 ## Key outcomes
 
-- **All three headline claims tested and overturned:** the 18% "surge" is mostly a change in survey weights, the "quadrupling" is a product-code split, and e-bikes are only modestly more severe than pedal bikes
-- Found that **60% of the 2024 increase comes from larger weights per record**, not more patients (records rose only 6.9%)
-- Rebuilt e-bike counts on consistent codes and on nurses' narratives: **+23% to +62% like-for-like growth**, with 95% CIs far below the claimed +300%
-- Showed that **falls by adults 65+ cause 51% of all severe ER cases**, and carry **63 times the predicted severe burden of e-bikes**
-- Recommended a **fall-prevention campaign for adults 65+** and their caregivers, which published programmes suggest could avert **168,000 to 203,000 severe cases a year** at full reach, and advised the city council against an e-bike ban
-- Delivered a **5-slide deck generated from the notebook's own metrics file**, so no number on a slide can drift from the analysis
+- **Overturned all three headline claims:** "surged 18%" is true but misleading, "quadrupled" is false, and "deadly new threat" is not supported
+- **Redirected the $10M:** falls among adults 65+ carry **63 times the predicted severe burden of e-bikes**, so we recommended a fall-prevention campaign that could avert **168,000 to 203,000 severe cases a year** at full reach, and no e-bike ban
+- **Three models, each the simplest that answers its question:** a Poisson forecast, an adjusted logistic regression and a four-model severity classifier tested on unseen 2024 data
+- **A deck that cannot drift from the analysis:** all five slides are generated from the notebook's own metrics file
 
 ---
 
